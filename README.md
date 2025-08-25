@@ -14,7 +14,7 @@ Ce projet utilise la recherche vectorielle pour recommander des plats en fonctio
 Le projet utilise les API suivantes :
 
 Hugging Face (InferenceClient) et 
-Google API (si nécessaire)
+Google API (optionel)
 
 ## 📊 Exemples de Résultats
 Une fois le notebook exécuté, vous obtiendrez des recommandations basées sur la similarité des plats.
